@@ -15,7 +15,7 @@ import pandas as pd
 # 1. KONFIGURASI
 # ============================================================
 FOLDER = os.path.dirname(os.path.abspath(__file__))
-KANDIDAT_FILE_DATA = ["resiko_kredit.xlsx"]  # nama file bisa beda ejaan
+KANDIDAT_FILE_DATA = ["resiko_kredit.xlsx"] 
 FILE_OUTPUT = "peringkat.xlsx"
 JUMLAH_TERBAIK = 10
 
